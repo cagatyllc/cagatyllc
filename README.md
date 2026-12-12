@@ -143,7 +143,6 @@ Discord music bot with slash commands.
 
 <img src="https://streak-stats.demolab.com?user=cagatyllc&theme=tokyonight&hide_border=true&background=00000000&ring=86A8E7&fire=91EAE4&currStreakLabel=86A8E7" alt="streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=cagatyllc&theme=tokyo-night&hide_border=true&bg_color=00000000&color=86A8E7&line=91EAE4&point=ffffff&area=true" alt="activity graph" />
 
 </div>
 
